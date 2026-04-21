@@ -1,0 +1,6 @@
+psycopg2-binary
+websockets
+streamlit
+pandas
+websocket-client
+streamlit-autorefresh
